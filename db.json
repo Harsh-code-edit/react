@@ -1,0 +1,139 @@
+{
+  "user": [
+    {
+      "id": "6eee",
+      "name": "harsh sailani",
+      "email": "harshsailani07@gmail.com",
+      "password": "ssssss"
+    },
+    {
+      "id": "85e4",
+      "name": "",
+      "email": "",
+      "password": ""
+    },
+    {
+      "id": "b555",
+      "name": "saurav",
+      "email": "saurav@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "e30e",
+      "name": "Vishal",
+      "email": "vishal@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "5385",
+      "name": "Vishal",
+      "email": "vishal@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "a7d8",
+      "name": "sunny",
+      "email": "sunny11@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "2c3b",
+      "name": "Himanshu",
+      "email": "himanshu20@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "10a7",
+      "name": "Himanshu",
+      "email": "himanshu20@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "a891",
+      "name": "sailani",
+      "email": "sailani@gmail.com",
+      "password": "14"
+    },
+    {
+      "id": "a4ba",
+      "name": "qwert",
+      "email": "qwert@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "b37d",
+      "name": "qwert",
+      "email": "qwert@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "dc75",
+      "name": "ravi",
+      "email": "ravi@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "b3e0",
+      "name": "ravi",
+      "email": "ravi@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "ea4e",
+      "name": "manav",
+      "email": "manav@gmail.com",
+      "password": "12345"
+    }
+  ],
+  "employees": [
+    {
+      "name": "varun",
+      "email": "varun@gmail.com",
+      "city": "delhi",
+      "designation": "video editor",
+      "id": "0df7"
+    },
+    {
+      "id": "c2e9",
+      "name": "nikhil",
+      "email": "nikhil123@gmail.com",
+      "city": "delhi",
+      "designation": "animation"
+    },
+    {
+      "id": "deff",
+      "name": "dakesh",
+      "email": "dakesh@gmail.com",
+      "city": "pune",
+      "designation": "java developer"
+    },
+    {
+      "id": "6314",
+      "name": "dummy",
+      "email": "dummy@gmail.com",
+      "city": "delhi",
+      "designation": "ms "
+    },
+    {
+      "name": "dummy123",
+      "email": "dummy123@gmail.com",
+      "city": "Indore",
+      "designation": "ms office",
+      "id": "262f"
+    },
+    {
+      "name": "deepak",
+      "email": "deepak@gmail.com",
+      "city": "shimla",
+      "designation": "MCA",
+      "id": "f898"
+    },
+    {
+      "name": "rohit",
+      "email": "rohit123@gmail.com",
+      "city": "MP",
+      "designation": "mern stack",
+      "id": "0f63"
+    }
+  ]
+}
